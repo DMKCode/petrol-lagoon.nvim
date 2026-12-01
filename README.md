@@ -3,10 +3,7 @@
 A dark, aquatic Neovim colorscheme, ported from the **Petrol Lagoon** iTerm2/Vim
 color scheme from [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/vim/Petrol-Lagoon.vim).
 
-The plugin itself is structured after [folke/tokyonight.nvim](https://github.com/folke/tokyonight.nvim):
-a Lua palette module, a config module with `on_colors`/`on_highlights` hooks,
-Treesitter + LSP highlight groups, common plugin integrations, and a
-`lualine` theme — but every color value in it comes straight from the
+Every color value in this plugin comes straight from the
 original Petrol Lagoon palette (with a small number of derived shades added
 for things the original 16/syntax-color scheme never had to define, like
 floating windows or git signs).
@@ -14,8 +11,8 @@ floating windows or git signs).
 ## Preview
 
 | Background | Foreground | Accent (cyan) | Accent (blue) | Accent (red) |
-| ---------- | ---------- | -------------- | -------------- | ------------- |
-| `#0c1618`  | `#c2d8d8`  | `#66d9cd`       | `#5b9fc4`       | `#ec8f88`      |
+| ---------- | ---------- | ------------- | ------------- | ------------ |
+| `#0c1618`  | `#c2d8d8`  | `#66d9cd`     | `#5b9fc4`     | `#ec8f88`    |
 
 ## Installation
 
@@ -23,9 +20,7 @@ floating windows or git signs).
 
 ```lua
 {
-  "yourname/petrol-lagoon.nvim",
-  -- or, if you're just testing it locally:
-  -- dir = "~/path/to/petrol-lagoon.nvim",
+  "DMKCode/petrol-lagoon.nvim",
   lazy = false,
   priority = 1000,
   opts = {
@@ -43,7 +38,7 @@ floating windows or git signs).
 
 ```lua
 use({
-  "yourname/petrol-lagoon.nvim",
+  "DMKCode/petrol-lagoon.nvim",
   config = function()
     require("petrol-lagoon").setup()
     vim.cmd.colorscheme("petrol-lagoon")
@@ -116,26 +111,26 @@ require("lualine").setup({
 
 ## Palette
 
-| Name          | Hex       | Used for                                      |
-| ------------- | --------- | ---------------------------------------------- |
-| `bg`          | `#0c1618` | Editor background                              |
-| `fg`          | `#c2d8d8` | Editor foreground                               |
-| `bg_highlight`| `#17393d` | CursorLine / Visual selection                   |
-| `fg_gutter`   | `#4d6467` | Comments / line numbers / folds                 |
-| `fg_dark`     | `#a0b8b8` | Operators / delimiters                          |
-| `cyan`        | `#66d9cd` | Special chars, tags, treesitter fields          |
-| `teal`        | `#3fc4b7` | SpellLocal, hints                               |
-| `bright_cyan` | `#35d0c0` | Cursor                                          |
-| `blue`        | `#5b9fc4` | Identifiers, functions, info diagnostics        |
-| `blue1`       | `#7db8d8` | Underlined text, links                          |
-| `purple`      | `#b5a7dd` | Preprocessor / includes / macros                |
-| `purple2`     | `#9d8ccc` | Titles, namespaces                              |
-| `green`       | `#8adaa8` | Types                                            |
-| `green1`      | `#6cc48e` | Strings, git add, ok diagnostics                |
-| `yellow`      | `#d1b366` | Constants / numbers                             |
-| `yellow2`     | `#e2c985` | Todo, search, warnings                          |
-| `red`         | `#ec8f88` | Keywords / statements                           |
-| `red1`        | `#e0736e` | Errors, exceptions                              |
+| Name           | Hex       | Used for                                 |
+| -------------- | --------- | ---------------------------------------- |
+| `bg`           | `#0c1618` | Editor background                        |
+| `fg`           | `#c2d8d8` | Editor foreground                        |
+| `bg_highlight` | `#17393d` | CursorLine / Visual selection            |
+| `fg_gutter`    | `#4d6467` | Comments / line numbers / folds          |
+| `fg_dark`      | `#a0b8b8` | Operators / delimiters                   |
+| `cyan`         | `#66d9cd` | Special chars, tags, treesitter fields   |
+| `teal`         | `#3fc4b7` | SpellLocal, hints                        |
+| `bright_cyan`  | `#35d0c0` | Cursor                                   |
+| `blue`         | `#5b9fc4` | Identifiers, functions, info diagnostics |
+| `blue1`        | `#7db8d8` | Underlined text, links                   |
+| `purple`       | `#b5a7dd` | Preprocessor / includes / macros         |
+| `purple2`      | `#9d8ccc` | Titles, namespaces                       |
+| `green`        | `#8adaa8` | Types                                    |
+| `green1`       | `#6cc48e` | Strings, git add, ok diagnostics         |
+| `yellow`       | `#d1b366` | Constants / numbers                      |
+| `yellow2`      | `#e2c985` | Todo, search, warnings                   |
+| `red`          | `#ec8f88` | Keywords / statements                    |
+| `red1`         | `#e0736e` | Errors, exceptions                       |
 
 See [`lua/petrol-lagoon/colors.lua`](lua/petrol-lagoon/colors.lua) for the
 full palette, including derived UI shades and the 16-color terminal ANSI
@@ -144,7 +139,6 @@ mapping.
 ## Credits
 
 - [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — original Petrol Lagoon palette.
-- [folke/tokyonight.nvim](https://github.com/folke/tokyonight.nvim) — structural inspiration for this plugin's layout and config API.
 
 ## License
 
